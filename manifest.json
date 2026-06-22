@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "MOOC Peer Grader",
+  "version": "0.1.0",
+  "description": "Grade icourse163 subjective peer-review pages with a local vision-model bridge.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "host_permissions": [
+    "https://www.icourse163.org/*",
+    "http://www.icourse163.org/*",
+    "http://127.0.0.1:34567/*",
+    "http://localhost:34567/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MOOC Peer Grader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
